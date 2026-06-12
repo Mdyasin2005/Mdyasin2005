@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋, I'm Md Yasin Mondal
 
-<!--
-**Mdyasin2005/Mdyasin2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Electrical Engineering Student
+🏫 MAKAUT, West Bengal
 
-Here are some ideas to get you started:
+💡 Interested in:
+- Artificial Intelligence
+- IoT Projects
+- Embedded Systems
+- Web Development
+- Python Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently Learning:
+- Machine Learning
+- Arduino & ESP32
+- Full Stack Development
+- Electrical Engineering Applications of AI
+
+🛠️ Tech Stack
+- Python
+- C
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Arduino
+- ESP32
+
+📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mdyasin2005&show_icons=true)
+
+📫 Reach Me
+- Email: yasheditz87@gmail.com
+- LinkedIn: 
+
+⭐ Building projects that combine Engineering + AI + IoT
