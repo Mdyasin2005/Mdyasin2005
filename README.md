@@ -48,12 +48,7 @@
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 </p>
 
-### 📊 GitHub Stats & Streaks
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Mdyasin2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mdyasin2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" />
-</div>
 
 ### 📊 GitHub Streak
 
