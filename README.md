@@ -1,18 +1,13 @@
 <div align="center">
 
-  <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF9C¢er=true&vCenter=true&width=700&lines=Hi%2C+I'm+Md+Yasin+Mondal+%F0%9F%91%8B;Applied+AI+%26+Full-Stack+Developer;B.Tech+Electrical+Engineering+%40+AOT" alt="Typing SVG" />
+  # Hi, I'm Md Yasin Mondal 👋
+  **Applied AI & Full-Stack Developer** · B.Tech Electrical Engineering @ AOT
 
-  <!-- Social & Profile Badges -->
-  <p>
-    <a href="https://www.linkedin.com/in/md-yasin-mondal">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/Mdyasin2005">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=Mdyasin2005&style=for-the-badge&color=00FF9C" alt="Profile Views" />
-  </p>
+  <br/>
+
+  <a href="https://www.linkedin.com/in/md-yasin-mondal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Mdyasin2005"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Mdyasin2005&style=for-the-badge&color=00FF9C" alt="Profile Views" />
 
 </div>
 
