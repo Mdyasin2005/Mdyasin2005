@@ -70,19 +70,7 @@
 
 ---
 
-### 📈 Contribution Activity Graph
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mdyasin2005&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mdyasin2005&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-</div>
 <div align="center">
   <img src="https://raw.githubusercontent.com/Mdyasin2005/Mdyasin2005/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
