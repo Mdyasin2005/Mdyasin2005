@@ -55,6 +55,8 @@
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mdyasin2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" />
 </div>
 
+### 📊 GitHub Streak
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Mdyasin2005&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="GitHub Streak" />
 </div>
