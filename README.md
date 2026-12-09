@@ -63,6 +63,13 @@
 
 ---
 
+### 🚀 Featured Project: BLACK BULL AI
+- **Live & Open Source:** [`Mdyasin2005/BlackBull-Ai`](https://github.com/Mdyasin2005/BlackBull-Ai)
+- **Stack:** Next.js · FastAPI · SQLite · JWT Auth · Google Gemini API
+- **Highlights:** User accounts, customizable personal memory, persistent chat history, and real-time AI responses.
+
+---
+
 ### 📈 Contribution Activity Graph
 
 <div align="center">
