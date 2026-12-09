@@ -48,8 +48,6 @@
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 </p>
 
----
-
 ### 📊 GitHub Stats & Streaks
 
 <div align="center">
@@ -64,12 +62,9 @@
 ---
 
 ### 🚀 Featured Project: BLACK BULL AI
-- **Live & Open Source:** [`Mdyasin2005/BlackBull-Ai`](https://github.com/Mdyasin2005/BlackBull-Ai)
-- **Stack:** Next.js · FastAPI · SQLite · JWT Auth · Google Gemini API
-- **Highlights:** User accounts, customizable personal memory, persistent chat history, and real-time AI responses.
-
----
-
+- **Repository:** [`Mdyasin2005/BlackBull-Ai`](https://github.com/Mdyasin2005/BlackBull-Ai)
+- **Tech Stack:** Next.js · FastAPI · SQLite · JWT Auth · Google Gemini API
+- **Key Features:** User accounts, customizable personal memory, persistent chat history, and real-time AI chat.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Mdyasin2005/Mdyasin2005/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
